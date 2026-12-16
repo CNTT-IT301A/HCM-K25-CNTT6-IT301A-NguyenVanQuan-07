@@ -6,7 +6,7 @@ def tong_anh(ds_anh):
     Ví dụ: tong_anh([40, 25, 60]) trả 125; tong_anh([]) trả 0."""
     if ds_anh is None:
         return 0 
-    return ds_anh[0] + tong_anh(ds_anh[1:1])
+    return ds_anh[0] + tong_anh(ds_anh[1:])
 
 
 
