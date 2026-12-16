@@ -5,7 +5,7 @@
 - **Lớp:CNTT6**
 - **Link repository:**
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini): GEMINI**
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:https://share.gemini.google/Gv1Uk5BmdKMp**
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:https://share.gemini.google/VfWoiFVahHNf**
 
 ## 4.6. Cặp đôi rời hàng chờ
 
