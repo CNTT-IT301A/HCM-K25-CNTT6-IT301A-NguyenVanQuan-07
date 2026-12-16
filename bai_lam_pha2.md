@@ -1,11 +1,11 @@
 # BÀI LÀM PHA 2 – HACKATHON 01
 
 - **Mã đề:** 07
-- **Họ tên:**
-- **Lớp:**
+- **Họ tênNguyen Van Quan:**
+- **Lớp:CNTT6**
 - **Link repository:**
-- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):**
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Công cụ AI đã dùng (ChatGPT/Claude/Gemini): GEMINI**
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:https://share.gemini.google/Gv1Uk5BmdKMp**
 
 ## 4.6. Cặp đôi rời hàng chờ
 
